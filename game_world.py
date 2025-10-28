@@ -1,6 +1,6 @@
 # world 0은 가장 낮은 layer
 # world 1은 그 위 layer
-world = [[],[]]
+world = [[],[],[]]
 
 def add_object(o, depth =0):
     world[depth].append(o)
